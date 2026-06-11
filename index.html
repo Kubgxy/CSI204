@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEXA | Creative Software House</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="HEXA - พรีเมียมซอฟต์แวร์เฮ้าส์ที่ให้บริการพัฒนาระบบเว็บ แอปพลิเคชันมือถือ และคลาวด์โซลูชัน ด้วยมาตรฐานวิศวกรรมระดับสูงและการออกแบบที่โดดเด่น">
+    <meta name="keywords" content="software house, รับทำเว็บ, รับทำแอป, พัฒนาซอฟต์แวร์, minimalist web design, custom software">
+    <meta name="author" content="HEXA Co.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hexa.design/">
+    <meta property="og:title" content="HEXA | Creative Software House">
+    <meta property="og:description" content="HEXA - พรีเมียมซอฟต์แวร์เฮ้าส์ที่ให้บริการพัฒนาระบบเว็บ แอปพลิเคชันมือถือ และคลาวด์โซลูชัน ด้วยมาตรฐานวิศวกรรมระดับสูงและการออกแบบที่โดดเด่น">
+    <meta property="og:image" content="https://hexa.design/og-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://hexa.design/">
+    <meta property="twitter:title" content="HEXA | Creative Software House">
+    <meta property="twitter:description" content="HEXA - พรีเมียมซอฟต์แวร์เฮ้าส์ที่ให้บริการพัฒนาระบบเว็บ แอปพลิเคชันมือถือ และคลาวด์โซลูชัน ด้วยมาตรฐานวิศวกรรมระดับสูงและการออกแบบที่โดดเด่น">
+    <meta property="twitter:image" content="https://hexa.design/og-image.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@700;800&family=Space+Mono&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Theme Initializer (Avoids Page Flash) -->
+    <script>
+        const savedTheme = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+            document.documentElement.setAttribute('data-theme', 'light');
+        }
+    </script>
+</head>
+<body>
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-to-content">ข้ามไปยังเนื้อหาหลัก</a>
+
+    <!-- Custom Cursor Pointer -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+    <!-- Background Grid Lines -->
+    <div class="grid-background">
+        <div class="grid-line line-v"></div>
+        <div class="grid-line line-v"></div>
+        <div class="grid-line line-v"></div>
+        <div class="grid-line line-h"></div>
+        <div class="grid-line line-h"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="#" class="site-logo" id="logoLink">
+                <span class="logo-symbol">HEXA</span>
+                <span class="logo-dot">.</span>
+            </a>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#about" class="nav-link">ปรัชญา</a></li>
+                    <li><a href="#services" class="nav-link">บริการ</a></li>
+                    <li><a href="#works" class="nav-link">ผลงาน</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="themeToggle" aria-label="สลับโหมดหน้าจอ">
+                    <span class="theme-icon icon-sun">☼</span>
+                    <span class="theme-icon icon-moon">☾</span>
+                </button>
+                
+                <div class="header-cta">
+                    <a href="#contact" class="btn-outline-cta">
+                        <span class="cta-text">เริ่มงานกับเรา</span>
+                        <span class="cta-arrow">→</span>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Toggle Button -->
+                <button class="mobile-toggle" aria-label="เปิดเมนูการทำงาน" id="menuToggle">
+                    <span class="toggle-bar"></span>
+                    <span class="toggle-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <nav class="mobile-nav">
+            <ul class="mobile-links">
+                <li><a href="#about" class="mobile-link">ปรัชญา</a></li>
+                <li><a href="#services" class="mobile-link">บริการ</a></li>
+                <li><a href="#works" class="mobile-link">ผลงาน</a></li>
+                <li><a href="#contact" class="mobile-link btn-mobile-cta">ติดต่อเรา →</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-subtext space-mono">/ CUSTOM ENGINEERING STUDIO</div>
+                <h1 class="hero-title">
+                    WE BUILD DIGITAL <br>
+                    <span class="text-stroke">PRODUCTS THAT</span> <br>
+                    <span class="interactive-word-container">
+                        <span id="typedWord" class="accent-color">ENGINEERED</span>
+                    </span>
+                </h1>
+                <div class="hero-bottom">
+                    <p class="hero-desc">
+                        เราคือทีมสถาปนิกซอฟต์แวร์ที่ออกแบบและพัฒนาระบบที่มีความเฉพาะตัวสูง ปลดแอกธุรกิจจากโซลูชันสำเร็จรูปด้วยงานโค้ดสถาปัตยกรรมชั้นสูงและการแสดงผลที่ลื่นไหล
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#works" class="btn-primary">
+                            <span>ดูเคสศึกษา</span>
+                            <span class="btn-icon">↳</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator space-mono">
+                <span>SCROLL DOWN</span>
+                <div class="scroll-bar"></div>
+            </div>
+        </section>
+
+        <!-- About / Philosophy Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-container">
+                <div class="about-layout">
+                    <div class="about-left">
+                        <div class="section-label space-mono">01 // PHILOSOPHY</div>
+                        <h2 class="section-title text-uppercase">ประณีตในวิศวกรรม<br>เด่นชัดในความเร็ว</h2>
+                    </div>
+                    <div class="about-right">
+                        <p class="paragraph-lead">
+                            เราไม่เชื่อในการทำซ้ำแบบเดิม ทุกโปรเจกต์คือการสร้างระบบขึ้นมาใหม่ด้วยความใส่ใจสูงสุด เพื่อประสิทธิภาพที่ตอบโจทย์โมเดลธุรกิจเฉพาะทางของคุณ
+                        </p>
+                        <p class="paragraph-body">
+                            การโค้ดของเรามุ่งเน้นไปที่ความสะอาด ความเป็นระเบียบ และการปรับแต่งระดับแกนหลัก (Core level) เพื่อให้แน่ใจว่าระบบจะรันได้อย่างรวดเร็วในพริบตา ปราศจากหนี้ทางเทคนิค และสามารถรองรับการขยายตัวในอนาคตได้อย่างไร้ขีดจำกัด
+                        </p>
+                        
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-num count-up" data-target="99.9">0</div>
+                                <div class="stat-label space-mono">uptime percentage</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-num count-up" data-target="100">0</div>
+                                <div class="stat-label space-mono">page speed score</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-num count-up" data-target="24">0</div>
+                                <div class="stat-label space-mono">hours delivery window</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header-asymmetric">
+                    <div class="section-label space-mono">02 // EXPERTISE</div>
+                    <h2 class="section-title">งานบริการที่เชี่ยวชาญ</h2>
+                </div>
+                
+                <div class="services-list">
+                    <!-- Service Box 1 -->
+                    <div class="service-panel">
+                        <div class="panel-header">
+                            <div class="panel-num space-mono">02.1</div>
+                            <h3 class="panel-title">Custom Core Applications</h3>
+                            <span class="panel-icon">+</span>
+                        </div>
+                        <div class="panel-body">
+                            <p>พัฒนาระบบหลังบ้านและซอฟต์แวร์แกนกลางของธุรกิจด้วยภาษาความเร็วสูง สถาปัตยกรรมแบบ Microservices และ API ที่ปลอดภัยและมีประสิทธิภาพ</p>
+                            <div class="panel-tags space-mono">
+                                <span>Rust</span>
+                                <span>Go</span>
+                                <span>Node.js</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Service Box 2 -->
+                    <div class="service-panel">
+                        <div class="panel-header">
+                            <div class="panel-num space-mono">02.2</div>
+                            <h3 class="panel-title">High-End Frontend Systems</h3>
+                            <span class="panel-icon">+</span>
+                        </div>
+                        <div class="panel-body">
+                            <p>สร้างหน้าจอเชื่อมต่อผู้ใช้ (UI) ที่เน้นความสวยงามระดับพรีเมียม ตอบสนองรวดเร็ว ปราศจากความล่าช้า และเป็นมิตรกับการจัดอันดับ SEO/GEO</p>
+                            <div class="panel-tags space-mono">
+                                <span>React</span>
+                                <span>Next.js</span>
+                                <span>Vanilla CSS</span>
+                                <span>Framer Motion</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service Box 3 -->
+                    <div class="service-panel">
+                        <div class="panel-header">
+                            <div class="panel-num space-mono">02.3</div>
+                            <h3 class="panel-title">Mobile Product Development</h3>
+                            <span class="panel-icon">+</span>
+                        </div>
+                        <div class="panel-body">
+                            <p>รับออกแบบและสร้างแอปพลิเคชันมือถือทั้งบน iOS และ Android เพื่อประสบการณ์ใช้งานที่ลื่นไหลไร้รอยต่อ และเป็นธรรมชาติของแพลตฟอร์ม</p>
+                            <div class="panel-tags space-mono">
+                                <span>React Native</span>
+                                <span>Swift UI</span>
+                                <span>Kotlin</span>
+                                <span>Flutter</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service Box 4 -->
+                    <div class="service-panel">
+                        <div class="panel-header">
+                            <div class="panel-num space-mono">02.4</div>
+                            <h3 class="panel-title">Cloud Infrastructure & DevOps</h3>
+                            <span class="panel-icon">+</span>
+                        </div>
+                        <div class="panel-body">
+                            <p>บริการจัดวางระบบโครงสร้างคลาวด์ความปลอดภัยสูง การทำระบบอัตโนมัติ CI/CD และระบบเก็บล็อก/เฝ้าระวังความปลอดภัยตลอด 24 ชั่วโมง</p>
+                            <div class="panel-tags space-mono">
+                                <span>AWS</span>
+                                <span>Docker</span>
+                                <span>Kubernetes</span>
+                                <span>Terraform</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works Section (Portfolio) -->
+        <section id="works" class="works-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header-asymmetric">
+                    <div class="section-label space-mono">03 // SELECTED WORKS</div>
+                    <h2 class="section-title">เคสผลงานศึกษา</h2>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="filter-container space-mono">
+                    <button class="filter-btn active" data-filter="all">ALL</button>
+                    <button class="filter-btn" data-filter="web">WEB APPLICATIONS</button>
+                    <button class="filter-btn" data-filter="mobile">MOBILE APPS</button>
+                    <button class="filter-btn" data-filter="cloud">CLOUD SYSTEM</button>
+                </div>
+
+                <!-- Works Grid -->
+                <div class="works-grid">
+                    <!-- Card 1 -->
+                    <div class="work-card" data-category="web">
+                        <div class="work-img-container">
+                            <div class="work-img-placeholder" style="background-color: #1a1a1a;">
+                                <div class="work-meta space-mono">WEB APPLICATION // REACT</div>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-title-row">
+                                <h3 class="work-title">KRONOS. - FinTech Asset Engine</h3>
+                                <span class="work-arrow">↗</span>
+                            </div>
+                            <p class="work-desc">ระบบประมวลผลการลงทุนและคำนวณสินทรัพย์ความเร็วสูง รองรับการคำนวณพร้อมกันกว่าล้านรายการต่อวินาที</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="work-card" data-category="mobile">
+                        <div class="work-img-container">
+                            <div class="work-img-placeholder" style="background-color: #222;">
+                                <div class="work-meta space-mono">MOBILE APPLICATION // SWIFTUI</div>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-title-row">
+                                <h3 class="work-title">AETHER - IoT Smart Control App</h3>
+                                <span class="work-arrow">↗</span>
+                            </div>
+                            <p class="work-desc">แอปพลิเคชันสำหรับควบคุมอุปกรณ์บ้านอัจฉริยะด้วยการเชื่อมต่อแบบเรียลไทม์ผ่านเกตเวย์ความหน่วงต่ำ</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="work-card" data-category="cloud">
+                        <div class="work-img-container">
+                            <div class="work-img-placeholder" style="background-color: #1c1c1c;">
+                                <div class="work-meta space-mono">CLOUD SYSTEMS // AWS & TERRAFORM</div>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-title-row">
+                                <h3 class="work-title">SENTRY - Scale Infrastructure</h3>
+                                <span class="work-arrow">↗</span>
+                            </div>
+                            <p class="work-desc">การปรับปรุงสถาปัตยกรรมระบบคลาวด์ให้กับแพลตฟอร์ม E-commerce ขนาดใหญ่ รองรับทราฟฟิกพุ่งสูงในช่วงเทศกาล</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="work-card" data-category="web">
+                        <div class="work-img-container">
+                            <div class="work-img-placeholder" style="background-color: #262626;">
+                                <div class="work-meta space-mono">WEB APPLICATION // NEXT.JS</div>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-title-row">
+                                <h3 class="work-title">NEBULA. - B2B Inventory Management</h3>
+                                <span class="work-arrow">↗</span>
+                            </div>
+                            <p class="work-desc">เว็บพอร์ทัลคลังสินค้าอัจฉริยะสำหรับซัพพลายเชนระดับภูมิภาค ด้วยระบบวิเคราะห์ข้อมูลเชิงทำนาย</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-container">
+                <div class="contact-layout">
+                    <div class="contact-left">
+                        <div class="section-label space-mono">04 // SAY HELLO</div>
+                        <h2 class="section-title">สร้างสิ่งดีๆ<br>ไปด้วยกัน</h2>
+                        <div class="contact-info-list space-mono">
+                            <div class="info-item">
+                                <span class="info-label">EMAIL:</span>
+                                <a href="mailto:hello@hexa.design" class="info-link">hello@hexa.design</a>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">PHONE:</span>
+                                <a href="tel:+6621234567" class="info-link">+66 2 123 4567</a>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">LOCATION:</span>
+                                <span class="info-text">BANGKOK, THAILAND</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-right">
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <input type="text" id="formName" required placeholder=" ">
+                                <label for="formName" class="form-label">ชื่อของคุณ</label>
+                                <span class="form-error" id="nameError">กรุณาระบุชื่อของคุณ</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="formEmail" required placeholder=" ">
+                                <label for="formEmail" class="form-label">อีเมลติดต่อ</label>
+                                <span class="form-error" id="emailError">กรุณาระบุอีเมลที่ถูกต้อง</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <textarea id="formMessage" rows="5" required placeholder=" "></textarea>
+                                <label for="formMessage" class="form-label">โปรเจกต์ที่สนใจหรือรายละเอียดความต้องการ</label>
+                                <span class="form-error" id="messageError">กรุณากรอกข้อความรายละเอียด</span>
+                            </div>
+
+                            <button type="submit" class="btn-submit">
+                                <span class="btn-submit-text">ส่งข้อความติดต่อ</span>
+                                <span class="btn-submit-icon">→</span>
+                            </button>
+                            <div class="form-status-msg" id="formStatus"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer space-mono">
+        <div class="footer-container">
+            <div class="footer-left">
+                <span>© 2026 HEXA CO. ALL RIGHTS RESERVED.</span>
+            </div>
+            <div class="footer-right">
+                <a href="#about" class="footer-link">PHILOSOPHY</a>
+                <a href="#services" class="footer-link">SERVICES</a>
+                <a href="#works" class="footer-link">WORKS</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
